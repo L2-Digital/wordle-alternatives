@@ -41,6 +41,7 @@
 * [Warmle](https://warmle.org/) - Wordle, but a yellow clue lets you know if are within 3 letters alphabetically for that position.
 * [Wordle Peaks](https://vegeta897.github.io/wordle-peaks/) - Wordle, but each position is hinted based on the alphabetical direction of the answer's letter in that position.
 * [Symble](https://www.symble.app/) - Wordle, but hints are given as a random 3 symbols and it is up to the player to determine what the symbols mean. Important to note: symbols clue at the answer letter in that position, not the guessed letter.
+* [WordJump](https://wordjump.fun/) - Daily word ladder: change one letter at a time to climb from a start word to a target word. Unlimited practice, solver and printable worksheets included; free in the browser.
 
 # Language/Regional Variants
 * [Le Mot](https://wordle.louan.me/) - French 
